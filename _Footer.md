@@ -1,1 +1,1 @@
-![](https://yt3.ggpht.com/a-/ACSszfHKOoj0lGeTKl66ZKHVNOLI44bPZhdpnaKLrw=s900-mo-c-c0xffffffff-rj-k-no)
+![](https://upload.wikimedia.org/wikipedia/commons/b/b5/Uni_oldenburg_logo.png)
