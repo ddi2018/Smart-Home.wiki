@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwji5quD8IXdAhVmqIsKHfNZBPAQjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCbVtIjTIrNYqozDxIJPjHHw&psig=AOvVaw0TxWo7ozj3xhyWuBZBoGHK&ust=1535206485035771)
+![](https://yt3.ggpht.com/a-/ACSszfHKOoj0lGeTKl66ZKHVNOLI44bPZhdpnaKLrw=s900-mo-c-c0xffffffff-rj-k-no)
