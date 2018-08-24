@@ -7,7 +7,7 @@
 * [Bewegungsmelder](https://github.com/ddi2018/Smart-Home/wiki/Bewegungssensor)
 * [Feuchtigkeitssensor](https://github.com/ddi2018/Smart-Home/wiki/Feuchtigkeitssensor)
 * [Klatschsensor](https://github.com/ddi2018/Smart-Home/wiki/Klatschsensor)
-* [Smart-Button](https://github.com/ddi2018/Smart-Home/wiki/Smart Button)
+* [Smart-Button](https://github.com/ddi2018/Smart-Home/wiki/Smart-Button)
 * [Magnetschalter](https://github.com/ddi2018/Smart-Home/wiki/Magnetschalter)
 * [Wetterstation](https://github.com/ddi2018/Smart-Home/wiki/Wetterstation)
 
