@@ -1,0 +1,1 @@
+## Erstellen einer smarten Wetterstation (Temperatur- und Luftdrucksensor)
