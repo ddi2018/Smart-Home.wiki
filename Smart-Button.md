@@ -1,1 +1,2 @@
 ## Erstellen eines Smart Buttonmoduls
+In Abbildung ist das Hardwaremodul Smart-Button dargestellt. Im unteren Bereichder Platine ist die Baugruppe zur Spannungsversorgung zu sehen. Rechts davon erkenntman die Taster zum Auslösen des Resets und des Programmiermodus. Die Programmier-schnittstelle befindet sich auf der gegenüberliegenden Seite der Platine. In der Mitte desModuls erkennt man den markanten roten Taster.![](search-ms:displayname=Suchergebnisse%20in%20"Downloads"&crumb=System.Generic.String%3Asmart&crumb=location:C%3A%5CUsers%5CHauke%5CDownloads)
