@@ -1,1 +1,1 @@
-## Willkommen zu den Smart Home Projekten der DDI für Schüler!
+## Willkommen zu dem IoT4School Wiki Smart Home Projekten für Schüler!
