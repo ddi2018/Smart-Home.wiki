@@ -6,3 +6,5 @@ Dieses Internet of Things Gerät ist mit Hilfe des Mikrofonmoduls KY-037 [Jil16]
 Das Mikrofonmodul besteht u.a. aus einem Mikrofon, einem Operationsverstärker und einem Trimmpotentiometer. Über den Ausgang A0 können die durch die Geräusche erzeugten Spannungen auslesen werden. Zusätzlich ist es möglich über den Trimmer einen Schwellwert einzustellen. Sobald dieser Überschritten wird, ist am Ausgang D0 eine logische 1 messbar. Die beschriebene Schaltung versorgt den Sensor mit einer Spannung von 3.3 V. Der digitale Ausgang D0 ist mit dem GPIO10 des ESP-12E Moduls verbunden. Darüber hinaus wurde eine Verbindung zwischen dem Ausgang A0 und dem analogen Eingang des Mikrocontrollers aufgebaut. Die gesamte Platine ist folgender Abbilung dargestellt. 
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/clap.png "Platine des IoT Sensors Clap Sense")
+
+Um Nachrichten zu empfangen, abonniert der Klatsch-Sensor den MQTT-Kanal _sub/Sen-sor/Klatsch/SUFFIX_. Das Suffix wird vom Namensvergabedienst verwaltet und zugewiesen. Die Eingabeparameter sind in der folgenden Tabelle aufgezählt.
