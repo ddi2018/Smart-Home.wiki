@@ -9,7 +9,7 @@ Dieser rote Taster ist über GPIO10 mit dem ESP-12E Modul verbunden. In Abbildun
 ![](https://github.com/ddi2018/Smart-Home/blob/master/Smarttaster%20Schaltkreis.png "Schaltplanausschnitt Smart-Button")
 
 ## Schnittstelle
-Der Mikrocontroller ist mit dem großen Taster, welcher sich mittig auf der Platine befin-det, in der Lage, vier unterschiedliche Klickmuster zu erkennen.Die Eingabeparameter werden mittels des Kanalssub/Sensor/Smart-Button/SUFFIX empfangen und sind in der Tabelle aufgelistet. Das Suffix ist eine ganze Zahl, richtet sichnach der Anzahl von Smart-Button Modulen im Netzwerk und wird vom Namensverga-bedienst verwaltet und zugewiesen.
+Der Mikrocontroller ist mit dem großen Taster, welcher sich mittig auf der Platine befin-det, in der Lage, vier unterschiedliche Klickmuster zu erkennen.Die Eingabeparameter werden mittels des Kanals _sub/Sensor/Smart-Button/SUFFIX_ empfangen und sind in der Tabelle aufgelistet. Das Suffix ist eine ganze Zahl, richtet sich nach der Anzahl von Smart-Button Modulen im Netzwerk und wird vom Namensvergabedienst verwaltet und zugewiesen.
 
 ![Eingabeschnittstellen des Sensors Smart-Button](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle1.png)
 
@@ -22,3 +22,5 @@ Nachrichten, die die Kennzeichnername,configoderstautsenthalten, werden akzeptie
 `}`
 
 Der Kennzeichnerstatusbenötigt keine zusätzlichen Parameter. Die Funktionalität wurde bereits erläutert. Die Ausgabeparameter werden mittels des _Kanalspub/Sensor/Smart-Button/SUFFIX_ versenden und sind in folgender Tabelle aufgelistet.
+
+![Ausgabeschnittstellen des Sensors Smart-Button](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle2.png)
