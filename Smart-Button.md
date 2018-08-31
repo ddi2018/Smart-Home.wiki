@@ -26,7 +26,8 @@ Der Kennzeichnerstatusbenötigt keine zusätzlichen Parameter. Die Funktionalit�
 ![Ausgabeschnittstellen des Sensors Smart-Button](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle2.png)
 
 Zum Versenden werden die Kennzeichnerdataundstatusverwendet. Wie zuvor erläutertkann das Modul vier Klickmuster unterscheiden. Es ist möglich einen einfachen Klick, zwei schnell aufeinander folgende Klicke, ein langes Drücken und das Loslassen deslangen Drückens des Taster zu erkennen. Diese Informationen werden mit dem _ParameterclickEvent_ zusammenfasst. Tätigt der Nutzer exemplarisch einen Doppelklick, so wirdfolgende Nachricht versendet:
+
 `{`
 `"identifier":"data",`
 `"clickEvent":"onDoubleClick"`
-`}
+`}`
