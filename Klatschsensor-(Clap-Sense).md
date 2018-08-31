@@ -1,5 +1,5 @@
 ## Erstellen eines smarten Klatschsensormoduls Clap Sense
-Dieses Internet of Things Gerät ist mit Hilfe des Mikrofonmoduls KY-037 [Jil16](https://github.com/ddi2018/Smart-Home/wiki/Literatur)[Ji16], welches in Abbildung X dargestellt ist, in der Lage Umgebungsgeräusche wahrzunehmen.Im Szenario wird diese Komponente zur Erkennung von einem doppelten Klatschen ver-wendet, wobei natürlich auch andere Anwendungsfälle denkbar sind.
+Dieses Internet of Things Gerät ist mit Hilfe des Mikrofonmoduls KY-037 [Jil16](https://github.com/ddi2018/Smart-Home/wiki/Literatur), welches in Abbildung X dargestellt ist, in der Lage Umgebungsgeräusche wahrzunehmen.Im Szenario wird diese Komponente zur Erkennung von einem doppelten Klatschen ver-wendet, wobei natürlich auch andere Anwendungsfälle denkbar sind.
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/Mikrofonmodul.png "Mikrofonmodul KY-037")
 
@@ -8,3 +8,7 @@ Das Mikrofonmodul besteht u.a. aus einem Mikrofon, einem Operationsverstärker u
 ![](https://github.com/ddi2018/Smart-Home/blob/master/clap.png "Platine des IoT Sensors Clap Sense")
 
 Um Nachrichten zu empfangen, abonniert der Klatsch-Sensor den MQTT-Kanal _sub/Sen-sor/Klatsch/SUFFIX_. Das Suffix wird vom Namensvergabedienst verwaltet und zugewiesen. Die Eingabeparameter sind in der folgenden Tabelle aufgezählt.
+
+![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle3.png "Eingabeschnittstellen des Klatsch-Sensor")
+
+
