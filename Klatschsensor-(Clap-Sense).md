@@ -2,3 +2,6 @@
 Dieses Internet of Things Gerät ist mit Hilfe des Mikrofonmoduls KY-037 [Jil16](https://github.com/ddi2018/Smart-Home/wiki/Literatur)[Ji16], welches in Abbildung X dargestellt ist, in der Lage Umgebungsgeräusche wahrzunehmen.Im Szenario wird diese Komponente zur Erkennung von einem doppelten Klatschen ver-wendet, wobei natürlich auch andere Anwendungsfälle denkbar sind.
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/Mikrofonmodul.png "Mikrofonmodul KY-037")
+
+Das Mikrofonmodul besteht u.a. aus einem Mikrofon, einem Operationsverstärker und einem Trimmpotentiometer. Über den Ausgang A0 können die durch die Geräusche erzeugten Spannungen auslesen werden. Zusätzlich ist es möglich über den Trimmer einen Schwellwert einzustellen. Sobald dieser Überschritten wird, ist am Ausgang D0 eine logische 1 messbar. Die beschriebene Schaltung versorgt den Sensor mit einer Spannung von 3.3 V. Der digitale Ausgang D0 ist mit dem GPIO10 des ESP-12E Moduls verbunden. Darüber hinaus wurde eine Verbindung zwischen dem Ausgang A0 und dem analogen Eingang des Mikrocontrollers aufgebaut. Die gesamte Platine ist folgender Abbilung dargestellt. 
+
