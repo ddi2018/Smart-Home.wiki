@@ -1,2 +1,2 @@
-* [Her13] HERTEL, Matthias: Arduino OneButton Library. http://www.mathertel.de/Arduino/OneButtonLibrary.aspx. Version: 2013. – Aufgerufen am 01.06.2017
-* [Ji16]JOY-IT: KY-037 Mikrofon Sensor Modul. http://sensorkit.joy-it.net/index.php?title=KY-037_Mikrofon_Sensor_Modul_-_hohe_Empfindlichkeit. Version: 2016. – Aufgerufen am 26.05.2017
+* [Her13]  HERTEL, Matthias: Arduino OneButton Library. http://www.mathertel.de/Arduino/OneButtonLibrary.aspx. Version: 2013. – Aufgerufen am 01.06.2017
+* [Ji16]  JOY-IT: KY-037 Mikrofon Sensor Modul. http://sensorkit.joy-it.net/index.php?title=KY-037_Mikrofon_Sensor_Modul_-_hohe_Empfindlichkeit. Version: 2016. – Aufgerufen am 26.05.2017
