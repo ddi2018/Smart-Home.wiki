@@ -1,2 +1,4 @@
 ## Erstellen eines smarten Klatschsensormoduls (Soundsensor)
-Dieses Internet of Things Gerät ist mit Hilfe des Mikrofonmoduls KY-037 [Ji16], welches in Abbildung 5.8 dargestellt ist, in der Lage Umgebungsgeräusche wahrzunehmen.Im Szenario wird diese Komponente zur Erkennung von einem doppelten Klatschen ver-wendet, wobei natürlich auch andere Anwendungsfälle denkbar sind.
+Dieses Internet of Things Gerät ist mit Hilfe des Mikrofonmoduls KY-037 [Ji16], welches in Abbildung X dargestellt ist, in der Lage Umgebungsgeräusche wahrzunehmen.Im Szenario wird diese Komponente zur Erkennung von einem doppelten Klatschen ver-wendet, wobei natürlich auch andere Anwendungsfälle denkbar sind.
+
+![](https://github.com/ddi2018/Smart-Home/blob/master/Mikrofonmodul.png)
