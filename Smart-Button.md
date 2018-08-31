@@ -5,4 +5,4 @@ In folgender Abbildung ist das Hardwaremodul Smart-Button dargestellt. Im untere
 
 Dieser rote Taster ist über GPIO10 mit dem ESP-12E Modul verbunden. In Abbildung X erkennt man, wie der Taster verschaltet ist. Mittels des 10 kW Pull-Down Widerstandes R2 wird GPIO10, solange der Taster nicht betätigt wird, mit Masse verbunden. Drückt man nun Taster S3, so liegt am Pin 3.3 V an und das Modul registriert einen Klick.
 
-![Schaltkreis]https://github.com/ddi2018/Smart-Home/blob/master/Smarttaster%20Schaltkreis.png
+![](https://github.com/ddi2018/Smart-Home/blob/master/Smarttaster%20Schaltkreis.png)
