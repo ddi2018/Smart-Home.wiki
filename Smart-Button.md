@@ -14,6 +14,7 @@ Der Mikrocontroller ist mit dem großen Taster, welcher sich mittig auf der Plat
 ![Eingabeschnittstellen des Sensors Smart-Button](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle1.png)
 
 Nachrichten, die die Kennzeichnername,configoderstautsenthalten, werden akzeptiert. Falls der Kennzeichnernamegefunden wird, prüft die Software, ob die Parameter _new_name_ und _suffix_ vorhanden sind. Beide Eingabewerte werden als String erwartet.Der Nutzer selbst benötigt diese Eingabeschnittstelle nicht, da diese ausschließlich zurKommunikation zwischen den Maschinen gilt.Nutzdaten, die mit dem Kennzeichnerconfigmarkiert sind, können die Parameterset_ticks,set_pressTicksundresetClicksenthalten.set_ticksist eine ganze Zahl zwischen 1 und 1000 und gibt die zu verstreichende Zeit in Millisekunden an, bis ein einfacher Klickregistriert wird. Tätigt der Nutzer in dieser Zeit einen zweiten Klick, so kann das Mo-dul einen Doppelklick registrieren. Der Parameterset_pressTicksist ganzzahlig von 1 bis 2000 definiert und gibt die Zeit in Millisekunden an, bis ein langes Drücken des Tasters erkannt wird. _resetClick_ setzt einen internen Zähler, welcher die Anzahl der insgesamt getätigten Klicks dokumentiert, auf 0 zurück. Um beispielsweise die Zeit, bis ein einfacher Klick registriert wird, auf 500 ms herunter zusetzen und dabei noch den Klickzähler neuzu starten, müsste folgende Nutzdaten versendet werden:
+
 `{`
 `"identifier":"name",`
 `"set_ticks":500,"`
