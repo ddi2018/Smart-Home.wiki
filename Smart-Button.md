@@ -34,12 +34,14 @@ Zum Versenden werden die Kennzeichnerdataundstatusverwendet. Wie zuvor erläuter
 
 Ein Statusbericht enthält Informationen über die Stellwerte der zuvor dargestellten Parameter _ticks_ und _pressTicks_. Der Parameter _totalClicks_ ist eine ganze Zahl und gibt an, wie oft der Taster seit des letzten Neustarts des Moduls betätigt wurde. Ein exemplarischer Statusbericht sieht folgendermaßen aus:
 
-`{`"identifier":"status",`
+`{`
 
-`"ticks":500,'
+`"identifier":"status",`
 
-'"pressTicks":1000,'
+`"ticks":500,`
 
-"clickEvent":80085}'
+`"pressTicks":1000,`
+
+`"clickEvent":80085}`
 
 `}`
