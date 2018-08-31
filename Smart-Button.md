@@ -20,3 +20,5 @@ Nachrichten, die die Kennzeichnername,configoderstautsenthalten, werden akzeptie
 `"set_ticks":500,"`
 `resetClicks":1`
 `}`
+
+Der Kennzeichnerstatusbenötigt keine zusätzlichen Parameter. Die Funktionalität wurde bereits erläutert. Die Ausgabeparameter werden mittels des _Kanalspub/Sensor/Smart-Button/SUFFIX_ versenden und sind in folgender Tabelle aufgelistet.
