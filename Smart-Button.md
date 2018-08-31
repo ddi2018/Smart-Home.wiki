@@ -10,3 +10,4 @@ Dieser rote Taster ist über GPIO10 mit dem ESP-12E Modul verbunden. In Abbildun
 
 ## Schnittstelle
 Der Mikrocontroller ist mit dem großen Taster, welcher sich mittig auf der Platine befin-det, in der Lage, vier unterschiedliche Klickmuster zu erkennen.Die Eingabeparameter werden mittels des Kanalssub/Sensor/Smart-Button/SUFFIXemp-fangen und sind in der Tabelle aufgelistet. Das Suffix ist eine ganze Zahl, richtet sichnach der Anzahl von Smart-Button Modulen im Netzwerk und wird vom Namensverga-bedienst verwaltet und zugewiesen.
+![Eingabeschnittstellen des Sensors Smart-Button](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle1.png)
