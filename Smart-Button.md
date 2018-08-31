@@ -1,5 +1,5 @@
 ## Erstellen eines Smart Buttonmoduls
-In Abbildung ist das Hardwaremodul Smart-Button dargestellt. Im unteren Bereich der Platine ist die Baugruppe zur Spannungsversorgung zu sehen. Rechts davon erkennt man die Taster zum Auslösen des Resets und des Programmiermodus. Die Programmierschnittstelle befindet sich auf der gegenüberliegenden Seite der Platine. In der Mitte des Moduls erkennt man den markanten roten Taster.
+In folgender Abbildung ist das Hardwaremodul Smart-Button dargestellt. Im unteren Bereich der Platine ist die Baugruppe zur Spannungsversorgung zu sehen. Rechts davon erkennt man die Taster zum Auslösen des Resets und des Programmiermodus. Die Programmierschnittstelle befindet sich auf der gegenüberliegenden Seite der Platine. In der Mitte des Moduls erkennt man den markanten roten Taster.
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/Smarttaster.png "Platine des IoT Sensors Smart-Button")
 
