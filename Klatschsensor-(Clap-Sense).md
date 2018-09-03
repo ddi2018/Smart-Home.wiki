@@ -1,5 +1,5 @@
 ## Erstellen eines smarten Klatschsensormoduls Clap Sense
-Dieses Internet of Things Gerät ist mit Hilfe des Mikrofonmoduls KY-037 [Jil16](https://github.com/ddi2018/Smart-Home/wiki/Literatur), welches in Abbildung X dargestellt ist, in der Lage Umgebungsgeräusche wahrzunehmen.Im Szenario wird diese Komponente zur Erkennung von einem doppelten Klatschen ver-wendet, wobei natürlich auch andere Anwendungsfälle denkbar sind.
+Dieses Internet of Things Gerät ist mit Hilfe des Mikrofonmoduls KY-037 [[Jil16]](https://github.com/ddi2018/Smart-Home/wiki/Literatur), welches in Abbildung X dargestellt ist, in der Lage Umgebungsgeräusche wahrzunehmen.Im Szenario wird diese Komponente zur Erkennung von einem doppelten Klatschen ver-wendet, wobei natürlich auch andere Anwendungsfälle denkbar sind.
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/Mikrofonmodul.png "Mikrofonmodul KY-037")
 
@@ -17,4 +17,4 @@ Nachrichten, die mit Kennzeichner _name_, _config_ und _status_ enthalten, werde
 
 Wenn der Sensor zwei kurze, laute und zeitlich dicht hintereinander gefolgte Geräusche wahrnimmt und der Parameter _pwr_ auf _on_ gesetzt ist, so versendet das Modul folgendeNachricht:
 
-`{` `"identifier":"data",` `"clapDetected":true` `}`
+`{` `"identifier": "data",` `"clapDetected": true` `}`
