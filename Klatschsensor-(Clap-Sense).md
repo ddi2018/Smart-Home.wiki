@@ -13,4 +13,8 @@ Um Nachrichten zu empfangen, abonniert der Klatsch-Sensor den MQTT-Kanal _sub/Se
 
 Nachrichten, die mit Kennzeichner _name_, _config_ und _status_ enthalten, werden vom Klatsch-Sensor akzeptiert. Da die Funktionalität von _config_ und _name_ bereits beschrieben wurde, wird nicht erneut auf diese eingegangen. Als Konfigurationsparameter erwartet der Klatschsensor die Parameter _set_pwr_, welcher es ermöglicht das Modul zu de- und aktivieren. Die Ausgabeparameter werden mittels des Kanal _spub/Sensor/Klatsch/SUFFIX_ versenden und sind in folgender Tabelle aufgelistet:
 
+![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle4.png "Ausgabeschnittstellen des Klatsch-Sensor")
 
+Wenn der Sensor zwei kurze, laute und zeitlich dicht hintereinander gefolgte Geräusche wahrnimmt und der Parameter _pwr_ auf _on_ gesetzt ist, so versendet das Modul folgendeNachricht:
+
+`{` "identifier":"data",` `"clapDetected":true` `}`
