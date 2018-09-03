@@ -17,4 +17,4 @@ Nachrichten, die mit Kennzeichner _name_, _config_ und _status_ enthalten, werde
 
 Wenn der Sensor zwei kurze, laute und zeitlich dicht hintereinander gefolgte Geräusche wahrnimmt und der Parameter _pwr_ auf _on_ gesetzt ist, so versendet das Modul folgendeNachricht:
 
-`{` "identifier":"data",` `"clapDetected":true` `}`
+`{` `"identifier":"data",` `"clapDetected":true` `}`
