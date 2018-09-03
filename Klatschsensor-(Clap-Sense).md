@@ -7,6 +7,7 @@ Das Mikrofonmodul besteht u.a. aus einem Mikrofon, einem Operationsverstärker u
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/clap.png "Platine des IoT Sensors Clap Sense")
 
+## Schnittstelle
 Um Nachrichten zu empfangen, abonniert der Klatsch-Sensor den MQTT-Kanal _sub/Sen-sor/Klatsch/SUFFIX_. Das Suffix wird vom Namensvergabedienst verwaltet und zugewiesen. Die Eingabeparameter sind in der folgenden Tabelle aufgezählt.
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle3.png "Eingabeschnittstellen des Klatsch-Sensor")
