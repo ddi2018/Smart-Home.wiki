@@ -1,1 +1,2 @@
-## Erstellen einer smarten Wetterstation (Temperatur- und Luftdrucksensor)
+## Erstellen einer smarten Wetterstation PIR (Temperatur- und Luftdrucksensor)
+## Einleitung
