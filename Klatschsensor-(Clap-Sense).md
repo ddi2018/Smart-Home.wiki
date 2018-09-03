@@ -20,3 +20,5 @@ Wenn der Sensor zwei kurze, laute und zeitlich dicht hintereinander gefolgte Ger
 `{` `"identifier": "data",` `"clapDetected": true` `}`
 
 Als Statusmeldung versendet _Clap-Sense_ den _pwr_ Zustand und die Anzahl der zuvor gemeldeten Klatschlaute.
+
+## Sensorfirmware
