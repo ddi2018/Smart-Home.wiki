@@ -23,3 +23,11 @@ Ausgabeparameter werden mittels des Kanals _pub/Sensor/PIR/SUFFIX_ versendet und
 Sobald der Sensor eine Bewegung feststellt, sich nicht in der Wartezeit _debounce_time_ befindet und der Sensormodus aufongestellt ist, wird eine Nachricht mit der Kennung _data_ und dem Paratmeter _motionDetected_ versendet. Eine Statusmeldung enthält drei Parameter. Zunächst gibt es _pwr_, welcher angibt, ob sich das Modul im Alarmmodus befindet. Der Parameter _debounceTime_ gibt die aktuell konfigurierte Wartezeit zwischen dem Versenden von Nachrichten an. Der letzte Wert _alarms_ zählt die Anzahl der gemeldeten Bewegungen. Hat das PIR Modul beispielsweise 912 Alarme gemeldet und befindet sich nicht im Alarmmodus, sieht der Statusbericht folgendermaßen aus:
 
 `{` `"identifier": "status",` `"pwr": "off",` `"debounceTime": 60,` `"alarms": 912` `}`
+
+## Sensorfirmware
+
+Der Aufbau der internen Variablen des PIR erinnert an die des Moduls Clap-Sense. Auchhier gibt es zwei Modi und eine gewisse Zeitsperre, die verhindern soll, dass der Sensor nicht zu oft Bewegungen detektiert. Standardmäßig liegt diese Zeitsperre bei 10 Sekunden. Die Sperre kann jedoch mit Hilfe von _config_ Daten, wie beschrieben, geändert werden. Zudem gibt es Zeitstempel und ebenfalls einen Zähler, umdie Anzahl der ausgelösten Alarme festzustellen. 
+
+Der Programmablauf wird folgendermaßen durchgeführt: Zunächst wird geprüft, ob am angeschlossenen Pin eine logische 1 anliegt. Im Anschluss werden zwei Zeitstempel verglichen um festzustellen, ob seit dem letzten Auslösen bereits zehn Sekunden vergangen sind. Ist zusätzlich noch der Alarmmodus aktiviert, sendet das Modul die in Kapitelabschnitt definierten Nutzdaten an den MQTT-Broker und inkrementiert die Anzahl der gesendeten Alarme um eins. Falls dieser Sensor mit der serielle Schnittstelle verbunden ist, erhält man zusätzlich noch eine Empfangsbestätigung. 
+
+Anwendungsfälle sind die Entwicklung einer Alarmanlage, die zusätzlich auch die Uhrzeit an dem der Bewegungsmelder ausgelöst wurde, aufzeichnet, oder ein Nachtlicht, welches beispielsweise mit der Wetterstation gekoppelt werden könnte. Der gemessene Wert des Fotowiderstandes signalisiert dem Aktor, dass es nun dunkel genug für die Verwen-dung des Nachtlichts ist.
