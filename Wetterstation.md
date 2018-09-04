@@ -1,3 +1,6 @@
 ## Einleitung
 
 Die Wetterstation besteht aus zwei Komponenten: dem Sensor DHT22 [Liu] und einem Fotowiderstand. Der DHT22 Sensor ist in der Lage die Lufttemperatur und die Luftfeuchtigkeit zu messen. Mittels dieser Parameter kann zusätzlich die gefühlte Temperatur berechnet werden. Der Sensor verfügt über 4 Pins, wovon 2 für die Energieversorgung reserviert sind und einer gar keine Funktion hat. Um eine gleichmäßige Energieversorgungsicher zu stellen, ist ein 100 nF Elektrolytkondensator zwischen _VCC_ und _GND_ eingebaut. Über den Signalpin, welcher über einem _Pull Up_ Widerstand mit _GPIO10_ verbunden ist, werden die Daten über einen _Single Bus_ ohne Takt übertragen [Liu, 6-9]. Auf Anfragesendet der Sensor 40 Bit Daten aus denen die Temperatur und Luftfeuchtigkeit ermitteltwerden kann. Der zuvor erwähnte Fotowiderstand mit dem _ADC_ Pin des ESP-12E Moduls verbunden.Da der Sensor äußerst einfach aufgebaut ist und die Messwerte auch temperaturabhängig schwanken [PJ16, 133], kann dieser nur dazu verwendet werden, Lichtquellen festzustellen. Um die Energiesparmodi nutzen zu können, sindzusätzlich Pin 1 und Pin 4 des ESP-12E Moduls miteinander verbunden. Die gesamtePlatine ist in folgender Abbildung dargestellt.
+
+![](https://github.com/ddi2018/Smart-Home/blob/master/Wetterstation.png "Platine des IoT Sensors Wetterstation")
+
