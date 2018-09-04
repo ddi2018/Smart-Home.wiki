@@ -14,10 +14,12 @@ Die Eingabeparameter werden mittels des Kanals _sub/Sensor/PIR/SUFFIX_ empfangen
 
 Nachrichten, die mit Kennzeichnername, _config_ und _status_ enthalten, werden vom Sensor akzeptiert. Da die Funktionalität von _config_ und name bereits beschrieben wurde, wird nicht erneut auf diese eingegangen. Als Konfigurationsparameter erwartetdas PIR-Modul die Parameter _set_pwr_ und _set_debounceTime_. Mittels _set_pwr_ kann manfestlegen, ob das Modul erkannte Bewegungen melden soll. Mit Hilfe des Parameters _set_debounceTime_ kann man ein Zeitintervall zwischen einer und 1024 Sekunden setzen. Sollte der Sensor eine Bewegung feststellen, so kann erst nach Ablauf dieser Zeit eineweiterer Alarm gemeldet werden. Ein beispielhafter Konfigurationsbefehl, der den Sensor aktiviert und die Sperrzeit auf 60 Sekunden setzt, ist Folgender:
 
-`{` `"identifier":"config",` `"set_pwr":"on",` `"set_debounceTime":60,` `}`
+`{` `"identifier": "config",` `"set_pwr": "on",` `"set_debounceTime": 60,` `}`
 
 Ausgabeparameter werden mittels des Kanals _pub/Sensor/PIR/SUFFIX_ versendet und sind in der folgenden Tabelle aufgelistet:
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle6.png "Ausgabeschnittstellen des PIR Sensors")
 
 Sobald der Sensor eine Bewegung feststellt, sich nicht in der Wartezeit _debounce_time_ befindet und der Sensormodus aufongestellt ist, wird eine Nachricht mit der Kennung _data_ und dem Paratmeter _motionDetected_ versendet. Eine Statusmeldung enthält drei Parameter. Zunächst gibt es _pwr_, welcher angibt, ob sich das Modul im Alarmmodus befindet. Der Parameter _debounceTime_ gibt die aktuell konfigurierte Wartezeit zwischen dem Versenden von Nachrichten an. Der letzte Wert _alarms_ zählt die Anzahl der gemeldeten Bewegungen. Hat das PIR Modul beispielsweise 912 Alarme gemeldet und befindet sich nicht im Alarmmodus, sieht der Statusbericht folgendermaßen aus:
+
+`{` `"identifier": "status",` `"pwr": "off",` `"debounceTime": 60,` `"alarms": 912` `}`
