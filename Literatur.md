@@ -1,3 +1,4 @@
 * [Her13]  HERTEL, Matthias: Arduino OneButton Library. http://www.mathertel.de/Arduino/OneButtonLibrary.aspx. Version: 2013. – Aufgerufen am 01.06.2017
 * [Ji16]  JOY-IT: KY-037 Mikrofon Sensor Modul. http://sensorkit.joy-it.net/index.php?title=KY-037_Mikrofon_Sensor_Modul_-_hohe_Empfindlichkeit. Version: 2016. – Aufgerufen am 26.05.2017
 * [Liu]   LIU, Thomas:Digital-outputrelativehumidity&temperaturesensor/moduleDHT22.https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf. – aufgerufen am 27.05.2015
+*   [PJ16] PLATT,  Charles  ;  JANSSON,  Fredrik:EncyclopediaofElectronicCompenents:Sensors. Maker Media, 2016
