@@ -6,3 +6,7 @@ In der Abbildung ist das Modul mit Sensor abgebildet. Man erkennt den PIR auf we
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/PIR.png "Platine des IoT Sensors PIR")
 
+## Schnittstelle
+
+Die Eingabeparameter werden mittels des Kanals _sub/Sensor/PIR/SUFFIX_ empfangenund sind in der folgenden Tabelle aufgelistet. Das Suffix wird vom Namensvergabedienst zugewiesen und verwaltet.
+
