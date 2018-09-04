@@ -19,3 +19,5 @@ Nachrichten, die mit Kennzeichnername, _config_ und _status_ enthalten, werden v
 Ausgabeparameter werden mittels des Kanals _pub/Sensor/PIR/SUFFIX_ versendet und sind in der folgenden Tabelle aufgelistet:
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle6.png "Ausgabeschnittstellen des PIR Sensors")
+
+Sobald der Sensor eine Bewegung feststellt, sich nicht in der Wartezeit _debounce_time_ befindet und der Sensormodus aufongestellt ist, wird eine Nachricht mit der Kennung _data_ und dem Paratmeter _motionDetected_ versendet. Eine Statusmeldung enthält drei Parameter. Zunächst gibt es _pwr_, welcher angibt, ob sich das Modul im Alarmmodus befindet. Der Parameter _debounceTime_ gibt die aktuell konfigurierte Wartezeit zwischen dem Versenden von Nachrichten an. Der letzte Wert _alarms_ zählt die Anzahl der gemeldeten Bewegungen. Hat das PIR Modul beispielsweise 912 Alarme gemeldet und befindet sich nicht im Alarmmodus, sieht der Statusbericht folgendermaßen aus:
