@@ -17,3 +17,5 @@ Nachrichten, die mit Kennzeichnername, _config_ und _status_ enthalten, werden v
 `{` `"identifier":"config",` `"set_pwr":"on",` `"set_debounceTime":60,` `}`
 
 Ausgabeparameter werden mittels des Kanals _pub/Sensor/PIR/SUFFIX_ versendet und sind in der folgenden Tabelle aufgelistet:
+
+![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle6.png "Ausgabeschnittstellen des PIR Sensors")
