@@ -1,4 +1,4 @@
-*  [Exp17]EXPRESSIF:ESP8266EX Datasheet. 5.4, 2017.http://espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf
+*  [Exp17]   EXPRESSIF:ESP8266EX Datasheet. 5.4, 2017.http://espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf
 * [HAO]   HAOYU, Electronics:HC-SR501. – Aufgerufen am 26.05.2017
 * [Her13]  HERTEL, Matthias: Arduino OneButton Library. http://www.mathertel.de/Arduino/OneButtonLibrary.aspx. Version: 2013. – Aufgerufen am 01.06.2017
 * [Ji16]  JOY-IT: KY-037 Mikrofon Sensor Modul. http://sensorkit.joy-it.net/index.php?title=KY-037_Mikrofon_Sensor_Modul_-_hohe_Empfindlichkeit. Version: 2016. – Aufgerufen am 26.05.2017
