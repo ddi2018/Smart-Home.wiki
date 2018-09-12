@@ -4,5 +4,6 @@ Die Wetterstation besteht aus zwei Komponenten: dem Sensor DHT22 [[Liu]](https:/
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/Wetterstation.png "Platine des IoT Sensors Wetterstation")
 
-##Schnittstellen
+## Schnittstellen
 Die Eingabeparameter werden mittels des MQTT Kanalssub/Sensor/Wetter/SUFFIXemp-fangen. Die definierten Eingabeschnittstellen sind in folgender Tabelle zusammengeführt:
+![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle%207.png "Eingabeschnittstellen der Wetterstation")
