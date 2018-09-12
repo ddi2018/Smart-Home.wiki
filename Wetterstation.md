@@ -13,3 +13,7 @@ Nachrichten, die mit Kennzeichner _name_, _config_ und _status_ enthalten, werde
 `{` `"identifier":` `"config",` `"set_mode":"pwr"` `}`
 
 Die Ausgabeparameter werden mittels des Kanals _pub/Sensor/Wetter/SUFFIX_ versenden und sind in folgender Tabelle aufgelistet:
+![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle%208.png "Ausgabeschnittstellen der Wetterstation")
+
+Mittels des Kennzeichners _data_ werden die Parameter _temp_, _hum_ ,_ldr_ und _hi_ zusammengefasst. Der Wertebereich ist durch die technische Spezifikation des Sensors [Liu, 2] und den 10 Bit Analog Digital Konverter eingegrenzt. Der Parametertempenthält die gemessene Lufttemperatur in Grad Celsius. _hum_ gibt die relative Luftfeuchtigkeit in Prozent an. Der Wert _ldr_ entspricht der hinter dem Fotoresistor gemessene und in einen digitalenWert umgewandelte Spannung. Je höher dieser Wert ist, desto geringer ist der Widerstand. Daraus lässt sich schließen, dass wenig Licht auf den Sensor fällt. Der letzte Parameter _hi_ bezeichnet den Hitzeindex, welcher die gefühlte Temperatur beschreibt. Dieser Wert berechnet sich aus der Lufttemperatur und Feuchtigkeit. Eine exemplarische Messung die von der Wetterstation versendet werden kann, könnte folgendermaßen aussehen:
+
