@@ -2,7 +2,7 @@
 
 Das Modul RGB-Controller abonniert den MQTT-Kanal _sub/Aktor/RGB-LED/SUFFIX_ um Nachrichten aus dem Netzwerk zu erhalten. Mit der aktuellen Firmware ist der Aktor in der Lage vier unterschiedliche Befehle auszuführen, welche in der folgenden Tabelle aufgeführt sind.
 
-![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle%207.png "Eingabeschnittstellen des RGB-Controllers")
+![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle9.png "Eingabeschnittstellen des RGB-Controllers")
 
 Mittels des Parameters _set_pwr_ kann die LED Leiste an und ausgeschaltet werden; der Mikrocontroller selbst ist davon nicht betroffen. In der Schnittstellendefinition der Yeelight Glühlampe ist vermerkt, dass eingehende Befehle zum Setzen der Farbe und der Helligkeit verworfen werden, falls die Glühlampe ausgeschaltet ist [Yee15, 11 ff.]. Da das System im Hinblick auf die Schnittstellen möglichst konsistent ist, werden Befehle zum Setzen der Farbe und der Helligkeit ebenfalls verworfen, falls der LED Streifenausgeschaltet ist.
  
@@ -19,5 +19,5 @@ Der Farbton bleibt während des Dimmvorgangs erhalten. Möchte man beispielsweis
 
 Die Ausgabeschnittstelle ist über dem MQTT-Kanal _pub/Aktor/RGB-LED/SUFFIX_ erreichbar. Wird der Aktor aufgefordert einen Statusbericht zu erfassen, so teilt dieser dannmit, ob die LED-Leiste angeschaltet ist, und welche Farb- bzw. Helligkeitswerte als letztesgesetzt wurden. Die Zusammenfassung der Parameter ist der folgenden Tabelle zu entnehmen.
 
-![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle%208.png "Ausgabeschnittstellen des RGB-Controllers")
+![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle10.png "Ausgabeschnittstellen des RGB-Controllers")
 
