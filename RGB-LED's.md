@@ -1,1 +1,0 @@
-## Erstellen einer smarten RGB-LED-Leiste
