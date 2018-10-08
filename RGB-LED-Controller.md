@@ -18,3 +18,6 @@ Der Farbton bleibt während des Dimmvorgangs erhalten. Möchte man beispielsweis
 `{` `"identifier":"data",` `"set_brightness":50,` `"set_rgb":[0,255,0]` `}`
 
 Die Ausgabeschnittstelle ist über dem MQTT-Kanal _pub/Aktor/RGB-LED/SUFFIX_ erreichbar. Wird der Aktor aufgefordert einen Statusbericht zu erfassen, so teilt dieser dannmit, ob die LED-Leiste angeschaltet ist, und welche Farb- bzw. Helligkeitswerte als letztesgesetzt wurden. Die Zusammenfassung der Parameter ist der folgenden Tabelle zu entnehmen.
+
+![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle%208.png "Ausgabeschnittstellen des RGB-Controllers")
+
