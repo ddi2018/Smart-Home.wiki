@@ -1,5 +1,5 @@
-## Erstellen eines smarten RGB-LED-Controllers
-
+## RGB-Controller
+Der RGB Controller ist in der Lage einen RGB-LED Streifen zu steuern. Die drei Farbkanäle sind folgendermaßen am ESP-12E Modul angeschlossen: Der rote Farbkanal ist mit _GPIO12_, der grüne mit _GPIO14_ und der blaue mit _GPIO13_ verbunden. _VCC_ des LED-Streifens ist direkt an der 12 V Spannungsversorgung angeschlossen. Um rotes Licht aufleuchten zu lassen, wird _GPIO12_ auf _low_ geschaltet. Da wie zuvor beschrieben sämtliche Pins nur 3.3 V tolerant sind, würde dieser Vorgang den Mikrocontroller zerstören. Aus diesem Grund wird MOSFET Transistor _IRLZ34N_ [Rec97] verwendet, welcher sich durch schnelle Schaltvorgänge auszeichnet. Diese sind notwendig, da die Farben auf dem LED-Streifen durch Pulsweitenmodulation erzeugt werden.
 
 ## Schnittstellen
 Das Modul RGB-Controller abonniert den MQTT-Kanal _sub/Aktor/RGB-LED/SUFFIX_ um Nachrichten aus dem Netzwerk zu erhalten. Mit der aktuellen Firmware ist der Aktor in der Lage vier unterschiedliche Befehle auszuführen, welche in der folgenden Tabelle aufgeführt sind.
@@ -22,4 +22,3 @@ Der Farbton bleibt während des Dimmvorgangs erhalten. Möchte man beispielsweis
 Die Ausgabeschnittstelle ist über dem MQTT-Kanal _pub/Aktor/RGB-LED/SUFFIX_ erreichbar. Wird der Aktor aufgefordert einen Statusbericht zu erfassen, so teilt dieser dannmit, ob die LED-Leiste angeschaltet ist, und welche Farb- bzw. Helligkeitswerte als letztesgesetzt wurden. Die Zusammenfassung der Parameter ist der folgenden Tabelle zu entnehmen.
 
 ![](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle10.png "Ausgabeschnittstellen des RGB-Controllers")
-
