@@ -12,3 +12,7 @@ Das Modul ist in der Lage 16.581.375 Farben darzustellen. Um einen Farbwert zu s
 
 `{` `"identifier":"data",` `"set_rgb":[255,0,0]` `}`
 
+Außerdem kann der RGB-Controller die Helligkeit in ganzzahligen Prozenten dimmen, wobei bei 0 % die Leiste aus ist und bei 100 % die LED in voller Helligkeit leuchtet.
+Der Farbton bleibt während des Dimmvorgangs erhalten. Möchte man beispielsweise die grüne Farbe anzeigen lassen, jedoch nur mit 50 % Helligkeit, so kann man auch beide Parameter miteinander kombinieren. Die Reihenfolge in der JSON Nachricht ist dabeinicht relevant. Es wird immer zuerst der Farbwert gesetzt und im Anschluss die Helligkeit gedimmt.
+
+`{` `"identifier":"data",` `"set_brightness":50,` `"set_rgb":[0,255,0]` `}`
