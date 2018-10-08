@@ -14,7 +14,7 @@
 
 **Smarte Aktoren**
 
-* [RGB-LED's](https://github.com/ddi2018/Smart-Home/wiki/RGB-LED's)
+* [RGB-LED-Controller](https://github.com/ddi2018/Smart-Home/wiki/RGB-Led-Controller)
 * [Servomotor](https://github.com/ddi2018/Smart-Home/wiki/Servomotor)
 * [Summer](https://github.com/ddi2018/Smart-Home/wiki/Summer)
 
