@@ -9,3 +9,6 @@ Mittels des Parameters _set_pwr_ kann die LED Leiste an und ausgeschaltet werden
 Aufgrund von Anwendungsfällen, in denen es lästig wäre die Leiste manuell an und aus zuschalten, wurde zusätzlich der Parameter _toggle_ eingefügt. Empfängt das Modul diesenBefehl, so wird der aktuelle Zustand des LED Streifens umgeschaltet. Wenn das Licht aus war, wird es angeschaltet und umgekehrt. Dies ist besonders bei der Implementierung eines Kippschalters hilfreich. 
 
 Das Modul ist in der Lage 16.581.375 Farben darzustellen. Um einen Farbwert zu setzen, muss ein Feld (array), welches aus drei ganzen Zahlen zwischen 0 und 255 besteht, empfangen werden. Die Farben ergeben sich dann aus dem RGB-Farbmodell, bei welchem die erste Zahl den Rotanteil, die zweite den Grünanteil und die dritte Zahl den Blauanteil darstellt. Um beispielsweise die Farbe Rot darzustellen, muss folgender Befehl an den Mikrocontroller gesendet werden:
+
+{{}{"identifier":"data",}{"set_rgb":[255,0,0]}{}}
+
