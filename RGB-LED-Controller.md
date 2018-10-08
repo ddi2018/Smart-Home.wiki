@@ -1,6 +1,13 @@
 ## RGB-Controller
 Der RGB Controller ist in der Lage einen RGB-LED Streifen zu steuern. Die drei Farbkanäle sind folgendermaßen am ESP-12E Modul angeschlossen: Der rote Farbkanal ist mit _GPIO12_, der grüne mit _GPIO14_ und der blaue mit _GPIO13_ verbunden. _VCC_ des LED-Streifens ist direkt an der 12 V Spannungsversorgung angeschlossen. Um rotes Licht aufleuchten zu lassen, wird _GPIO12_ auf _low_ geschaltet. Da wie zuvor beschrieben sämtliche Pins nur 3.3 V tolerant sind, würde dieser Vorgang den Mikrocontroller zerstören. Aus diesem Grund wird MOSFET Transistor _IRLZ34N_ [Rec97] verwendet, welcher sich durch schnelle Schaltvorgänge auszeichnet. Diese sind notwendig, da die Farben auf dem LED-Streifen durch Pulsweitenmodulation erzeugt werden.
 
+
+![](https://github.com/ddi2018/Smart-Home/blob/master/RGB%20Schaltplan.png "Schaltplan der Farbsteuerung")
+
+In der vorherigen Abbildung ist der Schaltplan, welcher die Realisierung der Farbkanalsteuerung darstellt, erkennbar. _Gate_ ist jeweils mit dem _GPIO_ verbunden. Sobald an diesem Eingang eine positive Spannung anliegt, schaltet der Transistor _Drain_, also den Farbkanal, und _Source_, in diesem Fall Masse, zusammen. Dadurch schließt sich der Stromkreis undder jeweilige Farbkanal leuchtet im Streifen auf. Um ungewollte Schaltvorgänge zu vermeiden, sind die Eingänge der _Gates_ jeweils über einen _Pull-Down_ Widerstand mit Masse verbunden. Die vollständige Platine ist in folgender Abbildung dargestellt.
+
+![](https://github.com/ddi2018/Smart-Home/blob/master/RGB.png "Platine des IoT Aktors RGB-Controller")
+
 ## Schnittstellen
 Das Modul RGB-Controller abonniert den MQTT-Kanal _sub/Aktor/RGB-LED/SUFFIX_ um Nachrichten aus dem Netzwerk zu erhalten. Mit der aktuellen Firmware ist der Aktor in der Lage vier unterschiedliche Befehle auszuführen, welche in der folgenden Tabelle aufgeführt sind.
 
