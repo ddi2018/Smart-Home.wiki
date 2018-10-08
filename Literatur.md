@@ -4,3 +4,4 @@
 * [Ji16]  JOY-IT: KY-037 Mikrofon Sensor Modul. http://sensorkit.joy-it.net/index.php?title=KY-037_Mikrofon_Sensor_Modul_-_hohe_Empfindlichkeit. Version: 2016. – Aufgerufen am 26.05.2017
 * [Liu]   LIU, Thomas: Digital-output relative humidity & temperatur esensor/module DHT22. https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf. – aufgerufen am 27.05.2015
 *   [PJ16] PLATT,  Charles  ;  JANSSON,  Fredrik: Encyclopedia of Electronic Compenents: Sensors. Maker Media, 2016
+* [Yee15]YEELIGHT:YeelightWiFiLightInter-OperationSpecification, 2015.https://www.yeelight.com/download/Yeelight_Inter-Operation_Spec.pdf. – Aufgerufen am 20.05.2017
