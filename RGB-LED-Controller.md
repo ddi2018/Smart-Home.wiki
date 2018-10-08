@@ -1,4 +1,4 @@
-## RGB-Controller
+## Entwicklung der IoT Hardwaremodule: RGB-Controller
 Der RGB Controller ist in der Lage einen RGB-LED Streifen zu steuern. Die drei Farbkanäle sind folgendermaßen am ESP-12E Modul angeschlossen: Der rote Farbkanal ist mit _GPIO12_, der grüne mit _GPIO14_ und der blaue mit _GPIO13_ verbunden. _VCC_ des LED-Streifens ist direkt an der 12 V Spannungsversorgung angeschlossen. Um rotes Licht aufleuchten zu lassen, wird _GPIO12_ auf _low_ geschaltet. Da wie zuvor beschrieben sämtliche Pins nur 3.3 V tolerant sind, würde dieser Vorgang den Mikrocontroller zerstören. Aus diesem Grund wird MOSFET Transistor _IRLZ34N_ [[Rec97]](https://github.com/ddi2018/Smart-Home/wiki/Literatur) verwendet, welcher sich durch schnelle Schaltvorgänge auszeichnet. Diese sind notwendig, da die Farben auf dem LED-Streifen durch Pulsweitenmodulation erzeugt werden.
 
 
