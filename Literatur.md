@@ -7,4 +7,5 @@
 * [Liu]   LIU, Thomas: Digital-output relative humidity & temperatur esensor/module DHT22. https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf. – aufgerufen am 27.05.2015
 *   [PJ16] PLATT,  Charles  ;  JANSSON,  Fredrik: Encyclopedia of Electronic Compenents: Sensors. Maker Media, 2016
 * [Rec97] RECTIFIER, International I.:IRLZ34N, 1997.http://www.irf.com/product-info/datasheets/data/irlz34n.pdf. – Aufgerufen am27.05.2017
+* [Yee]YEELIGHT: Yeelight LED Bulb(Color).https://www.yeelight.com/en_US/product/wifi-led-c. – Aufgerufen am 20.05.2017
 * [Yee15] YEELIGHT: Yeelight WiFi Light Inter-Operation Specification, 2015.https://www.yeelight.com/download/Yeelight_Inter-Operation_Spec.pdf. – Aufgerufen am 20.05.2017
