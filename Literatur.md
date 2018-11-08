@@ -3,6 +3,7 @@
 * [GW02] GONZALEZ, Rafael ; WOODS, Richard E.:DigitalImageProcessing. Prenti-ce Hall Press, 2002
 * [HAO]   HAOYU, Electronics:HC-SR501. – Aufgerufen am 26.05.2017
 * [Her13]  HERTEL, Matthias: Arduino OneButton Library. http://www.mathertel.de/Arduino/OneButtonLibrary.aspx. Version: 2013. – Aufgerufen am 01.06.2017
+* [IISC] ITEAD-INTELLIGENT-SYSTEMS-CO.LTD: Sonoff: ITEAD WiFi Wireless Smart Switch. http://sonoff.itead.cc/en/products/sonoff/sonoff-basic. – Aufgerufen am 19.05.2017
 * [Ji16]  JOY-IT: KY-037 Mikrofon Sensor Modul. http://sensorkit.joy-it.net/index.php?title=KY-037_Mikrofon_Sensor_Modul_-_hohe_Empfindlichkeit. Version: 2016. – Aufgerufen am 26.05.2017
 * [Liu]   LIU, Thomas: Digital-output relative humidity & temperatur esensor/module DHT22. https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf. – aufgerufen am 27.05.2015
 *   [PJ16] PLATT,  Charles  ;  JANSSON,  Fredrik: Encyclopedia of Electronic Compenents: Sensors. Maker Media, 2016
