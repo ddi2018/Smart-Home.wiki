@@ -15,3 +15,9 @@ Die Yeelight Glühlampe ist das erste kommerzielle Produkt, welches in die Infra
 Der Softwareadapter der Glühlampe akzeptiert Nachrichten mit den Kennzeichnern _data_ und _status_. Die Eingabeparameter mit dem Kennzeichner _data_ wurden bereits beschrieben. Die Ausgabeschnittstelle der Yeelight Glühlampen sind über den Kanal _pub/Aktor/Yeelight/SUFFIX_ zu erreichen. Auf Anfrage übersendet der Softwareadapter die in folgender Tabelle gelisteten Parameter.
 
 ![Ausgabeschnittstellen der RGBW-Glühlampe](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle%2012.png)
+
+Neben den bereits bekannten Parametern, erhält man zusätzlich die Information, ob die Lampe mit dem Netzwerk verbunden ist. Die Beleuchtungseinheit wird als _offline_ angezeigt, wenn diese vom Stromnetz getrennt ist. Darüber hinaus antwortet die Glühlampe mit ihrer IP-Adresse - der nativen Ein- und Ausgabeschnittstelle.
+
+## Aktorfirmware
+
+Da an der Firmware der Yeelight Glühlampe keine Änderungen vorgenommen werden konnten, wird auf die oben genannte Beschreibung des Softwareadapters verwiesen.
