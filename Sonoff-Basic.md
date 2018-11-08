@@ -1,0 +1,1 @@
+# Erstellen einer Sonoff Basic Station
