@@ -9,3 +9,9 @@ Die Platine des Moduls Sonoff Basic wurde einmalig aus dem Gehäuse entfernt und
 
 ## Kommunikationsarchitektur und Schnittstellen
 Das Modul Sonoff Basic erfüllt innerhalb der Infrastruktur die Aufgabe einer schaltbaren Steckdose. Die Firmware der Steckdose abonniert den Kanal _sub/Aktor/Steckdose/SUFFIX_ und kann mittels der in folgender Tabelle aufgeführten Parameter an und ausgeschaltet werden. Wenn die Steckdose ausgeschaltet ist, so wird das Gerät, welches mit dieser verbunden ist, nicht mehr mit Energie versorgt und schaltet sich folglich ebenfalls aus.
+
+![Eingabeschnittstellen der Steckdose](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle%2013.png)
+
+Der Ausgabeparameter der Steckdose ist über den Kanal _pub/Aktor/Steckdose/SUFFIX_ empfangbar. Die Definition der Ausgabeschnittstelle ist in der folgenden Tabelle dargestellt.
+
+![Ausgabeschnittstellen der Steckdose](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle%2014.png)
