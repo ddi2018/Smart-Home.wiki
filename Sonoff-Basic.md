@@ -15,3 +15,5 @@ Das Modul Sonoff Basic erfüllt innerhalb der Infrastruktur die Aufgabe einer sc
 Der Ausgabeparameter der Steckdose ist über den Kanal _pub/Aktor/Steckdose/SUFFIX_ empfangbar. Die Definition der Ausgabeschnittstelle ist in der folgenden Tabelle dargestellt.
 
 ![Ausgabeschnittstellen der Steckdose](https://github.com/ddi2018/Smart-Home/blob/master/Tabelle%2014.png)
+
+Die Statusmeldung enthält die Information, ob der Zustand der Steckdose gerade an oder aus ist. Dies ist sinnvoll, um auch außerhalb eines Raumes feststellen zu können, ob die an der Steckdose beispielsweise eine angeschlossene Stehlampe mit Strom versorgt wird oder nicht. Damit ist die Schnittstellendefinition der verwendeten Hardwaremodule vollständig. 
