@@ -1,1 +1,0 @@
-## Erstellen eines smarten Summers
